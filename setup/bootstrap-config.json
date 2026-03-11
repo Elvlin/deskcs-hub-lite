@@ -1,0 +1,12 @@
+{
+  "appName": "DeskCS Hub Lite",
+  "appVersion": "1.0.0",
+  "platform": "win32",
+  "arch": "x64",
+  "minWindowsBuild": 17763,
+  "requiredFreeSpaceMb": 700,
+  "installDirName": "DeskCS Hub Lite",
+  "packageUrl": "https://github.com/OWNER/REPO/releases/download/v1.0.0/deskcs-hub-lite-win32-x64-1.0.0.zip",
+  "packageSha256": "512729d220887879c97ba7bb802476ba97c8de96fadb0199d17c973140194fbd",
+  "exeName": "DeskCS Hub Lite.exe"
+}
